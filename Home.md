@@ -1,0 +1,3 @@
+Welcome to the lenguajes-FaridSB wiki!
+
+apuntes, notas, etc...
