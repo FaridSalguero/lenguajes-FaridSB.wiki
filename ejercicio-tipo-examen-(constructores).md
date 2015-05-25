@@ -15,4 +15,11 @@
     }
     
 }
+
 `
+# ejercicios de contructores               //este codigo no tiene error   
+
+publuc Test1{
+   public Test1(){  }
+   public void Test1{  }                  //es un metodo por la palabra "void" xq es un tipo de retorno
+
