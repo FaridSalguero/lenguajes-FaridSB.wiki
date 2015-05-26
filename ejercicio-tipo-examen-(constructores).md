@@ -21,7 +21,7 @@
 
 publuc Test1{
    public Test1(){  }
-   public void Test1{  }                  //es un metodo por la palabra "void" xq es un tipo de retorno
+   public void Test1{  }                  //esté un metodo por la palabra "void" xq es un tipo de retorno
 
 # ejercicio tipo examen 2
 public clas Test1{
